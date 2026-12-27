@@ -146,6 +146,79 @@ h1 {
   margin: 0;
 }
 
+.core-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.core-card {
+  padding: 1.4rem 1.5rem;
+  border: 1px solid #d9dee4;
+  border-radius: 6px;
+  background-color: #fcfcfa;
+}
+
+.core-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.65rem;
+}
+
+.core-header h2 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #1c2833;
+}
+
+.core-badge {
+  display: inline-block;
+  padding: 0.15rem 0.55rem;
+  font-size: 0.78rem;
+  color: #2c4a6e;
+  background-color: #eaf1f8;
+  border: 1px solid #cddceb;
+  border-radius: 999px;
+}
+
+.core-desc {
+  margin: 0 0 1rem;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.core-download {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.download-btn {
+  display: inline-block;
+  padding: 0.55rem 1.1rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #fff;
+  background-color: #2c4a6e;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background-color 0.15s ease;
+}
+
+.download-btn:hover {
+  background-color: #1f3652;
+}
+
+.core-meta {
+  font-size: 0.85rem;
+  color: #5c6670;
+}
+
 footer {
   margin-top: 1.75rem;
   padding-top: 1rem;
